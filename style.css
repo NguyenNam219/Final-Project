@@ -1,0 +1,85 @@
+/* Reset & Accessibility */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 6px;
+    background: #000;
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+}
+.skip-link:focus {
+    top: 6px;
+    z-index: 1000;
+}
+
+/* Navigation - Flexbox */
+.navbar {
+    background: #333;
+    padding: 1rem;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    justify-content: center;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+.navbar a:hover {
+    background: #555;
+}
+
+/* Grid layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Box model cho từng card */
+.card {
+    border: 3px solid #333;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 5px solid #333;
+}
+.card h3 {
+    padding: 15px;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+/* nth-child example */
+.card:nth-child(odd) {
+    border-color: #e91e63;
+}
+.card:nth-child(even) img {
+    border-radius: 50%;
+}
+
+/* Hover pseudo-class */
+.card:hover {
+    border-color: #00bcd4;
+}
